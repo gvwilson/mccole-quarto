@@ -177,6 +177,11 @@ A brief orientation for this Quarto book template.
 - Uses `--lua-filter=mccole/inc-pandoc.lua` (so `{{< inc >}}` works),
   `--syntax-highlighting=tango`, and `--mathjax`
 
+## Images
+
+- Use `![caption](url){fig-alt="alt text"}` for images
+- The alt text must not exactly duplicate the caption
+
 ## PDF
 
 - `make pdf` runs `quarto render --to pdf`
